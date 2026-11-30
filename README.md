@@ -16,6 +16,18 @@ AtlasBot is a small web crawler that reads the **public home page** of a company
 - Never fetches LinkedIn or other social media pages.
 - Does not collect personal data about individuals.
 
+## Source code
+
+The crawler itself has not been written yet, and there is no source repository for it. This repo only holds this information page. The behaviour described above is the design AtlasBot will follow.
+
+Modules that will enforce it:
+
+| Concern | Module |
+| --- | --- |
+| `robots.txt` handling | TBD |
+| Rate limiting (one request at a time per site) | TBD |
+| HTML size cap | TBD |
+
 ## Opt out or ask a question
 
 Email **khandelwal.aryan2416@gmail.com** with your domain and we will stop crawling it and add it to a block list. You can also block AtlasBot yourself in `robots.txt`:
