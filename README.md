@@ -11,8 +11,8 @@ AtlasBot is a small web crawler that reads the **public home page** of a company
 ## How it behaves
 
 - Respects `robots.txt`.
-- Makes at most one request at a time per site, and keeps the overall request rate low.
-- Fetches HTML only, with a size cap. It does not log in, submit forms, or visit login-protected pages.
+- Makes at most one request at a time per site, waits at least 10 seconds between requests to the same site, and honors any `Crawl-delay` in `robots.txt` if it is longer.
+- Fetches HTML only, and stops reading a page after 1 MB. It does not log in, submit forms, or visit login-protected pages.
 - Never fetches LinkedIn or other social media pages.
 - Does not collect personal data about individuals.
 
